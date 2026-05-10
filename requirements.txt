@@ -1,0 +1,52 @@
+# ============================================================
+# requirements.txt – Smart Water Management RL
+# ============================================================
+# Pin major versions for reproducibility.
+# Use `pip install -r requirements.txt` to install.
+# ============================================================
+
+# --- Core RL ---
+gymnasium==0.29.1
+stable-baselines3==2.3.2
+sb3-contrib==2.3.0          # extra SB3 algorithms (optional)
+
+# --- Deep Learning (CPU build; swap for +cu121 for GPU) ---
+torch==2.2.2
+torchvision==0.17.2
+
+# --- MLOps ---
+mlflow==2.13.0
+dvc==3.50.1
+dvc-gdrive==3.0.1           # DVC remote backend (swap for s3/azure as needed)
+
+# --- API ---
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+
+# --- Data & Visualisation ---
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.8.4
+seaborn==0.13.2
+scipy==1.13.0
+
+# --- Utilities ---
+pyyaml==6.0.1
+python-dotenv==1.0.1
+tqdm==4.66.4
+rich==13.7.1
+
+# --- Logging ---
+tensorboard==2.16.2
+
+# --- Testing ---
+pytest==8.2.0
+pytest-cov==5.0.0
+httpx==0.27.0               # async HTTP client for TestClient
+anyio==4.4.0
+
+# --- Linting (dev) ---
+ruff==0.4.7
+black==24.4.2
+isort==5.13.2

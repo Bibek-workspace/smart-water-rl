@@ -1,0 +1,79 @@
+# configs/ppo_config.yaml
+# ---------------------------------------------------------
+# PPO Hyperparameters for Smart Water Management RL Agent
+# ---------------------------------------------------------
+
+experiment:
+  name: "smart_water_ppo_v1"
+  tags:
+    - "PPO"
+    - "water-management"
+    - "gymnasium"
+
+env:
+  n_tanks: 3
+  tank_capacity: 1000.0
+  tank_min_level: 50.0
+  pump_flow_rate: 50.0
+  valve_flow_rate: 30.0
+  base_demand: [20.0, 25.0, 15.0]
+  demand_noise_std: 5.0
+  demand_peak_prob: 0.1
+  demand_peak_multiplier: 3.0
+  leakage_rate: 0.005
+  pump_energy_cost: 1.0
+  valve_energy_cost: 0.3
+  overflow_penalty: 10.0
+  shortage_penalty: 15.0
+  wastage_penalty: 5.0
+  energy_penalty: 0.1
+  efficiency_bonus: 2.0
+  max_steps: 500
+  supply_refill_rate: 80.0
+
+training:
+  algorithm: "PPO"
+  total_timesteps: 500000
+  n_envs: 4                    # parallel environments for data collection
+  learning_rate: 0.0003
+  n_steps: 2048                # rollout buffer size per env
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  clip_range_vf: null          # no VF clipping by default
+  ent_coef: 0.01               # entropy encourages exploration
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  target_kl: null
+  normalize_advantage: true
+
+policy:
+  type: "MlpPolicy"
+  net_arch:
+    pi: [256, 256]             # policy network layers
+    vf: [256, 256]             # value network layers
+  activation_fn: "tanh"
+
+evaluation:
+  eval_freq: 10000             # evaluate every N timesteps
+  n_eval_episodes: 10
+  deterministic: true
+
+checkpointing:
+  save_freq: 50000
+  keep_checkpoints: 5
+  best_model_save_path: "models/best_model"
+
+logging:
+  tensorboard_log: "logs/tensorboard"
+  mlflow_tracking_uri: "http://127.0.0.1:5000"
+  log_interval: 1              # log every N updates
+  verbose: 1
+
+paths:
+  model_dir: "models"
+  data_dir: "data"
+  reports_dir: "reports"
+  experiments_dir: "experiments"

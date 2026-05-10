@@ -1,0 +1,52 @@
+# dvc.yaml
+# ============================================================
+# DVC Pipeline – Smart Water Management RL
+# ============================================================
+# Stages run in order. DVC tracks all outputs and caches them.
+# Run with: dvc repro
+# ============================================================
+
+stages:
+
+  # Stage 1: generate/validate synthetic demand data
+  generate_data:
+    cmd: python pipelines/generate_data.py --config configs/ppo_config.yaml
+    deps:
+      - pipelines/generate_data.py
+      - configs/ppo_config.yaml
+    outs:
+      - data/processed/demand_profiles.csv
+
+  # Stage 2: train the RL agent
+  train:
+    cmd: python train.py --config configs/ppo_config.yaml --timesteps 500000
+    deps:
+      - train.py
+      - sim/water_env.py
+      - pipelines/callbacks.py
+      - configs/ppo_config.yaml
+      - data/processed/demand_profiles.csv
+    outs:
+      - models/best_model/best_model.zip
+      - models/final_model.zip
+      - models/vec_normalize.pkl
+      - logs/tensorboard/
+    metrics:
+      - reports/eval_summary.json:
+          cache: false
+
+  # Stage 3: evaluate the trained model
+  evaluate:
+    cmd: python evaluate.py --model models/best_model/best_model.zip --episodes 20 --no_mlflow
+    deps:
+      - evaluate.py
+      - sim/water_env.py
+      - models/best_model/best_model.zip
+      - configs/ppo_config.yaml
+    outs:
+      - reports/eval_metrics.png
+      - reports/tank_trajectories.png
+      - reports/reward_distribution.png
+    metrics:
+      - reports/eval_summary.json:
+          cache: false

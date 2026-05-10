@@ -1,0 +1,13 @@
+# configs/mlflow_config.yaml
+mlflow:
+  tracking_uri: "http://localhost:5000"
+  experiment_name: "smart-water-rl"
+  artifact_location: "mlruns"
+  auto_log: true
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)s | %(name)s | %(message)s"
+  log_file: "logs/training.log"
+  rotate_mb: 50
+  backup_count: 5

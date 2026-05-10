@@ -1,0 +1,148 @@
+2026-05-10 13:14:05 | INFO     | __main__ | Config loaded from: configs/ppo_config.yaml
+2026-05-10 13:14:05 | INFO     | __main__ | Training for 500,000 timesteps with 4 parallel envs
+2026-05-10 13:19:12 | INFO     | __main__ | Config loaded from: configs/ppo_config.yaml
+2026-05-10 13:19:12 | INFO     | __main__ | Training for 500,000 timesteps with 4 parallel envs
+2026-05-10 13:21:49 | INFO     | __main__ | Config loaded from: configs/ppo_config.yaml
+2026-05-10 13:21:49 | INFO     | __main__ | Training for 500,000 timesteps with 4 parallel envs
+2026-05-10 13:23:14 | INFO     | __main__ | Config loaded from: configs/ppo_config.yaml
+2026-05-10 13:23:14 | INFO     | __main__ | Training for 500,000 timesteps with 4 parallel envs
+2026-05-10 13:23:15 | INFO     | __main__ | Starting training …
+2026-05-10 13:23:16 | INFO     | pipelines.callbacks | [step=8192] overflow=2352.0 shortage=7919.5 energy=484.1 wastage=2352.0
+2026-05-10 13:23:19 | INFO     | pipelines.callbacks | [step=16384] overflow=1883.9 shortage=7435.0 energy=485.8 wastage=1883.9
+2026-05-10 13:23:22 | INFO     | pipelines.callbacks | [step=24576] overflow=931.3 shortage=6849.3 energy=505.5 wastage=931.3
+2026-05-10 13:23:25 | INFO     | pipelines.callbacks | [step=32768] overflow=357.0 shortage=6300.7 energy=521.2 wastage=357.0
+2026-05-10 13:28:29 | INFO     | __main__ | Config loaded from: configs/ppo_config.yaml
+2026-05-10 13:28:29 | INFO     | __main__ | Training for 500,000 timesteps with 4 parallel envs
+2026-05-10 13:28:29 | INFO     | __main__ | Starting training …
+2026-05-10 13:28:30 | INFO     | pipelines.callbacks | [step=8192] overflow=2317.7 shortage=7854.2 energy=478.9 wastage=2317.7
+2026-05-10 13:28:33 | INFO     | pipelines.callbacks | [step=16384] overflow=2025.1 shortage=7507.0 energy=485.6 wastage=2025.1
+2026-05-10 13:28:36 | INFO     | pipelines.callbacks | [step=24576] overflow=1374.6 shortage=7163.5 energy=506.5 wastage=1374.6
+2026-05-10 13:28:39 | INFO     | pipelines.callbacks | [step=32768] overflow=700.9 shortage=6859.5 energy=525.6 wastage=700.9
+2026-05-10 13:28:43 | INFO     | pipelines.callbacks | [step=40960] overflow=242.5 shortage=6414.1 energy=540.7 wastage=242.5
+2026-05-10 13:28:46 | INFO     | pipelines.callbacks | [step=49152] overflow=40.4 shortage=6176.3 energy=542.2 wastage=40.4
+2026-05-10 13:28:49 | INFO     | pipelines.callbacks | [step=57344] overflow=6.3 shortage=5638.7 energy=539.1 wastage=6.3
+2026-05-10 13:28:53 | INFO     | pipelines.callbacks | [step=65536] overflow=0.1 shortage=4872.0 energy=486.9 wastage=0.1
+2026-05-10 13:28:56 | INFO     | pipelines.callbacks | [step=73728] overflow=5.6 shortage=3543.4 energy=383.2 wastage=5.6
+2026-05-10 13:29:00 | INFO     | pipelines.callbacks | [step=81920] overflow=0.0 shortage=2138.3 energy=258.2 wastage=0.0
+2026-05-10 13:29:03 | INFO     | pipelines.callbacks | [step=90112] overflow=5.1 shortage=1541.7 energy=205.2 wastage=5.1
+2026-05-10 13:29:06 | INFO     | pipelines.callbacks | [step=98304] overflow=8.1 shortage=946.3 energy=142.6 wastage=8.1
+2026-05-10 13:29:09 | INFO     | pipelines.callbacks | [step=106496] overflow=2.4 shortage=542.2 energy=100.2 wastage=2.4
+2026-05-10 13:29:12 | INFO     | pipelines.callbacks | [step=114688] overflow=6.6 shortage=354.2 energy=84.0 wastage=6.6
+2026-05-10 13:29:15 | INFO     | pipelines.callbacks | [step=122880] overflow=0.0 shortage=132.7 energy=61.9 wastage=0.0
+2026-05-10 13:29:18 | INFO     | pipelines.callbacks | [step=131072] overflow=0.0 shortage=83.5 energy=57.4 wastage=0.0
+2026-05-10 13:29:21 | INFO     | pipelines.callbacks | [step=139264] overflow=0.0 shortage=71.2 energy=55.7 wastage=0.0
+2026-05-10 13:29:24 | INFO     | pipelines.callbacks | [step=147456] overflow=0.0 shortage=26.9 energy=49.9 wastage=0.0
+2026-05-10 13:29:28 | INFO     | pipelines.callbacks | [step=155648] overflow=0.0 shortage=19.0 energy=49.2 wastage=0.0
+2026-05-10 13:29:31 | INFO     | pipelines.callbacks | [step=163840] overflow=0.0 shortage=14.1 energy=48.3 wastage=0.0
+2026-05-10 13:29:34 | INFO     | pipelines.callbacks | [step=172032] overflow=0.0 shortage=8.0 energy=47.0 wastage=0.0
+2026-05-10 13:29:37 | INFO     | pipelines.callbacks | [step=180224] overflow=0.0 shortage=5.1 energy=45.4 wastage=0.0
+2026-05-10 13:29:40 | INFO     | pipelines.callbacks | [step=188416] overflow=0.0 shortage=4.7 energy=45.3 wastage=0.0
+2026-05-10 13:29:43 | INFO     | pipelines.callbacks | [step=196608] overflow=0.0 shortage=4.0 energy=44.8 wastage=0.0
+2026-05-10 13:29:45 | INFO     | pipelines.callbacks | Checkpoint saved → models/checkpoints/rl_model_200000_steps.zip
+2026-05-10 13:29:46 | INFO     | pipelines.callbacks | [step=204800] overflow=0.0 shortage=3.3 energy=45.0 wastage=0.0
+2026-05-10 13:29:49 | INFO     | pipelines.callbacks | [step=212992] overflow=0.0 shortage=2.8 energy=44.7 wastage=0.0
+2026-05-10 13:29:52 | INFO     | pipelines.callbacks | [step=221184] overflow=0.0 shortage=2.6 energy=44.8 wastage=0.0
+2026-05-10 13:29:55 | INFO     | pipelines.callbacks | [step=229376] overflow=0.0 shortage=1.8 energy=44.7 wastage=0.0
+2026-05-10 13:29:58 | INFO     | pipelines.callbacks | [step=237568] overflow=0.0 shortage=1.8 energy=46.3 wastage=0.0
+2026-05-10 13:30:01 | INFO     | pipelines.callbacks | [step=245760] overflow=0.0 shortage=2.0 energy=44.6 wastage=0.0
+2026-05-10 13:30:04 | INFO     | pipelines.callbacks | [step=253952] overflow=0.0 shortage=1.4 energy=45.7 wastage=0.0
+2026-05-10 13:30:07 | INFO     | pipelines.callbacks | [step=262144] overflow=0.0 shortage=1.7 energy=45.2 wastage=0.0
+2026-05-10 13:30:11 | INFO     | pipelines.callbacks | [step=270336] overflow=0.0 shortage=1.8 energy=46.2 wastage=0.0
+2026-05-10 13:30:14 | INFO     | pipelines.callbacks | [step=278528] overflow=0.0 shortage=1.4 energy=46.5 wastage=0.0
+2026-05-10 13:30:17 | INFO     | pipelines.callbacks | [step=286720] overflow=0.0 shortage=1.5 energy=47.4 wastage=0.0
+2026-05-10 13:30:20 | INFO     | pipelines.callbacks | [step=294912] overflow=0.0 shortage=1.3 energy=48.0 wastage=0.0
+2026-05-10 13:30:23 | INFO     | pipelines.callbacks | [step=303104] overflow=0.0 shortage=1.3 energy=47.2 wastage=0.0
+2026-05-10 13:30:26 | INFO     | pipelines.callbacks | [step=311296] overflow=0.0 shortage=1.1 energy=47.9 wastage=0.0
+2026-05-10 13:30:30 | INFO     | pipelines.callbacks | [step=319488] overflow=0.0 shortage=1.4 energy=48.3 wastage=0.0
+2026-05-10 13:30:33 | INFO     | pipelines.callbacks | [step=327680] overflow=0.0 shortage=1.3 energy=50.5 wastage=0.0
+2026-05-10 13:30:36 | INFO     | pipelines.callbacks | [step=335872] overflow=0.0 shortage=1.1 energy=51.0 wastage=0.0
+2026-05-10 13:30:40 | INFO     | pipelines.callbacks | [step=344064] overflow=0.0 shortage=1.0 energy=51.2 wastage=0.0
+2026-05-10 13:30:43 | INFO     | pipelines.callbacks | [step=352256] overflow=0.0 shortage=0.9 energy=51.3 wastage=0.0
+2026-05-10 13:30:46 | INFO     | pipelines.callbacks | [step=360448] overflow=0.0 shortage=0.8 energy=51.2 wastage=0.0
+2026-05-10 13:30:49 | INFO     | pipelines.callbacks | [step=368640] overflow=0.0 shortage=0.8 energy=51.7 wastage=0.0
+2026-05-10 13:30:52 | INFO     | pipelines.callbacks | [step=376832] overflow=0.0 shortage=0.8 energy=54.8 wastage=0.0
+2026-05-10 13:30:55 | INFO     | pipelines.callbacks | [step=385024] overflow=0.0 shortage=0.9 energy=54.7 wastage=0.0
+2026-05-10 13:30:59 | INFO     | pipelines.callbacks | [step=393216] overflow=0.0 shortage=0.7 energy=53.4 wastage=0.0
+2026-05-10 13:31:02 | INFO     | pipelines.callbacks | Checkpoint saved → models/checkpoints/rl_model_400000_steps.zip
+2026-05-10 13:31:02 | INFO     | pipelines.callbacks | [step=401408] overflow=0.0 shortage=1.1 energy=53.5 wastage=0.0
+2026-05-10 13:31:05 | INFO     | pipelines.callbacks | [step=409600] overflow=0.0 shortage=0.6 energy=56.5 wastage=0.0
+2026-05-10 13:31:08 | INFO     | pipelines.callbacks | [step=417792] overflow=0.0 shortage=0.8 energy=55.5 wastage=0.0
+2026-05-10 13:31:11 | INFO     | pipelines.callbacks | [step=425984] overflow=0.0 shortage=0.6 energy=57.9 wastage=0.0
+2026-05-10 13:31:14 | INFO     | pipelines.callbacks | [step=434176] overflow=0.0 shortage=0.7 energy=57.0 wastage=0.0
+2026-05-10 13:31:17 | INFO     | pipelines.callbacks | [step=442368] overflow=0.0 shortage=0.8 energy=57.1 wastage=0.0
+2026-05-10 13:31:20 | INFO     | pipelines.callbacks | [step=450560] overflow=0.0 shortage=0.7 energy=57.2 wastage=0.0
+2026-05-10 13:31:24 | INFO     | pipelines.callbacks | [step=458752] overflow=0.0 shortage=0.6 energy=57.7 wastage=0.0
+2026-05-10 13:31:27 | INFO     | pipelines.callbacks | [step=466944] overflow=0.0 shortage=0.9 energy=57.7 wastage=0.0
+2026-05-10 13:31:30 | INFO     | pipelines.callbacks | [step=475136] overflow=0.0 shortage=0.9 energy=57.4 wastage=0.0
+2026-05-10 13:31:33 | INFO     | pipelines.callbacks | [step=483328] overflow=0.0 shortage=0.5 energy=57.4 wastage=0.0
+2026-05-10 13:31:36 | INFO     | pipelines.callbacks | [step=491520] overflow=0.0 shortage=0.7 energy=57.3 wastage=0.0
+2026-05-10 13:31:39 | INFO     | pipelines.callbacks | [step=499712] overflow=0.0 shortage=0.6 energy=58.2 wastage=0.0
+2026-05-10 13:31:42 | INFO     | pipelines.callbacks | [step=507904] overflow=0.0 shortage=0.5 energy=60.0 wastage=0.0
+2026-05-10 13:31:44 | INFO     | __main__ | Training complete in 3.3 min
+2026-05-10 13:31:44 | INFO     | __main__ | Final model saved → models/final_model.zip
+2026-05-10 13:31:44 | INFO     | __main__ | All done.
+2026-05-10 13:38:02 | INFO     | __main__ | Loading model from: models/best_model/best_model.zip
+2026-05-10 13:38:02 | INFO     | __main__ | Running 20 evaluation episodes …
+2026-05-10 13:38:03 | INFO     | __main__ | Episode   1/20 | Reward=   659.7 | Overflow=    0.0L | Shortage=   12.1L | Energy= 585.5U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode   2/20 | Reward=   220.2 | Overflow=    0.0L | Shortage=   74.0L | Energy= 993.0U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode   3/20 | Reward=  2064.2 | Overflow=    0.0L | Shortage=    0.0L | Energy=1207.8U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode   4/20 | Reward=  -596.6 | Overflow=    0.0L | Shortage=   79.3L | Energy= 666.0U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode   5/20 | Reward=   -54.3 | Overflow=    0.0L | Shortage=   62.8L | Energy= 864.0U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode   6/20 | Reward=   490.0 | Overflow=    0.0L | Shortage=    7.7L | Energy= 541.7U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode   7/20 | Reward=  1073.0 | Overflow=    0.0L | Shortage=   26.1L | Energy=1079.3U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode   8/20 | Reward=  2122.0 | Overflow=    0.0L | Shortage=    0.0L | Energy=1200.3U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode   9/20 | Reward=   551.1 | Overflow=    0.0L | Shortage=    0.0L | Energy= 568.9U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode  10/20 | Reward=   156.6 | Overflow=    0.0L | Shortage=   59.4L | Energy= 947.9U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode  11/20 | Reward=   170.4 | Overflow=    0.0L | Shortage=   27.3L | Energy= 592.1U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode  12/20 | Reward=  1198.7 | Overflow=    0.0L | Shortage=    0.0L | Energy= 843.2U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode  13/20 | Reward=   992.6 | Overflow=    0.0L | Shortage=   12.3L | Energy= 864.7U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode  14/20 | Reward=   521.6 | Overflow=    0.0L | Shortage=    0.0L | Energy= 794.2U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode  15/20 | Reward=   756.7 | Overflow=    0.0L | Shortage=    0.0L | Energy= 603.3U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode  16/20 | Reward=  1179.5 | Overflow=    0.0L | Shortage=    0.0L | Energy= 784.6U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode  17/20 | Reward=   704.5 | Overflow=    0.0L | Shortage=    0.0L | Energy= 615.4U
+2026-05-10 13:38:03 | INFO     | __main__ | Episode  18/20 | Reward=  2370.1 | Overflow=    0.0L | Shortage=    0.0L | Energy=1209.1U
+2026-05-10 13:38:04 | INFO     | __main__ | Episode  19/20 | Reward=  1235.1 | Overflow=    0.0L | Shortage=   27.0L | Energy=1167.9U
+2026-05-10 13:38:04 | INFO     | __main__ | Episode  20/20 | Reward=   912.3 | Overflow=    0.0L | Shortage=    0.8L | Energy= 719.4U
+2026-05-10 13:38:04 | INFO     | __main__ | 
+===== EVALUATION SUMMARY =====
+2026-05-10 13:38:04 | INFO     | __main__ |   energy_efficiency                  : 0.0012
+2026-05-10 13:38:04 | INFO     | __main__ |   n_steps_max                        : 500.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   n_steps_mean                       : 351.8000
+2026-05-10 13:38:04 | INFO     | __main__ |   n_steps_median                     : 342.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   n_steps_min                        : 227.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   n_steps_std                        : 93.8145
+2026-05-10 13:38:04 | INFO     | __main__ |   total_energy_max                   : 1209.1000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_energy_mean                  : 842.4150
+2026-05-10 13:38:04 | INFO     | __main__ |   total_energy_median                : 818.7000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_energy_min                   : 541.7000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_energy_std                   : 228.8453
+2026-05-10 13:38:04 | INFO     | __main__ |   total_overflow_max                 : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_overflow_mean                : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_overflow_median              : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_overflow_min                 : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_overflow_std                 : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_reward_max                   : 2370.0900
+2026-05-10 13:38:04 | INFO     | __main__ |   total_reward_mean                  : 836.3605
+2026-05-10 13:38:04 | INFO     | __main__ |   total_reward_median                : 730.5650
+2026-05-10 13:38:04 | INFO     | __main__ |   total_reward_min                   : -596.6467
+2026-05-10 13:38:04 | INFO     | __main__ |   total_reward_std                   : 724.3739
+2026-05-10 13:38:04 | INFO     | __main__ |   total_shortage_max                 : 79.3364
+2026-05-10 13:38:04 | INFO     | __main__ |   total_shortage_mean                : 19.4332
+2026-05-10 13:38:04 | INFO     | __main__ |   total_shortage_median              : 4.2204
+2026-05-10 13:38:04 | INFO     | __main__ |   total_shortage_min                 : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_shortage_std                 : 26.6375
+2026-05-10 13:38:04 | INFO     | __main__ |   total_wastage_max                  : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_wastage_mean                 : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_wastage_median               : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_wastage_min                  : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   total_wastage_std                  : 0.0000
+2026-05-10 13:38:04 | INFO     | __main__ |   water_waste_score                  : 19.4332
+2026-05-10 13:38:04 | INFO     | __main__ | Summary saved → reports/eval_summary.json
+2026-05-10 13:38:04 | INFO     | __main__ | Saved → reports/eval_metrics.png
+2026-05-10 13:38:05 | INFO     | __main__ | Saved → reports/tank_trajectories.png
+2026-05-10 13:38:05 | INFO     | __main__ | Saved → reports/reward_distribution.png
+2026-05-10 13:38:05 | INFO     | __main__ | Metrics and plots logged to MLflow.
+2026-05-10 13:38:05 | INFO     | __main__ | Evaluation complete.
+2026-05-10 13:43:27 | INFO     | api.main | Loading model: models/best_model/best_model.zip
+2026-05-10 13:43:27 | INFO     | api.main | Model loaded successfully.
+2026-05-10 13:43:27 | INFO     | api.main | VecNormalize stats loaded.
